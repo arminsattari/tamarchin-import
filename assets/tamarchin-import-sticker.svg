@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Tamarchin Import sticker emblem</title>
+  <desc id="desc">A golden emblem showing the mountain pass of Tamarchin and a freight container.</desc>
+  <defs>
+    <linearGradient id="gold" x1="72" y1="54" x2="442" y2="462" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE08E"/><stop offset=".55" stop-color="#F0BD59"/><stop offset="1" stop-color="#D9972D"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="128" y1="130" x2="388" y2="396" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#174A4A"/><stop offset="1" stop-color="#102B37"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="512" height="512" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#102B37" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M158 34h196c69 0 124 55 124 124v185c0 74-60 135-135 135H169c-75 0-135-61-135-135V158C34 89 89 34 158 34Z" fill="url(#gold)" stroke="#FFF6D9" stroke-width="16"/>
+    <path d="M164 56h187c58 0 105 47 105 105v180c0 62-50 112-112 112H168c-62 0-112-50-112-112V164c0-60 48-108 108-108Z" fill="none" stroke="#96661F" stroke-opacity=".35" stroke-width="5"/>
+  </g>
+  <g fill="none" stroke="url(#ink)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m112 221 79-81 58 54 57-66 95 96"/>
+    <path d="M130 238h254v111H130z"/>
+    <path d="M181 239v109m51-109v109m51-109v109m51-109v109"/>
+    <path d="M105 373h302"/>
+    <path d="M222 411h68m-48-28 14-24 15 24"/>
+  </g>
+</svg>
